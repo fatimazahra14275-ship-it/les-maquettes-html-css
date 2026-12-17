@@ -1,0 +1,74 @@
+i{
+    color: rgb(253, 52, 183);
+    font-size: 80px;
+}
+#header{
+    
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.tanyin{
+    list-style: none;
+    
+    
+    
+}
+#lfo9{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    
+    border: 2px solid rgb(252, 190, 230);
+    background-color: rgb(252, 190, 230);
+    color: rgb(185, 14, 125);
+    border-radius: 5px;
+}
+body{
+    background-color: rgb(255, 217, 240);
+}
+#tani{
+    display: flex;
+    justify-content: center;
+}
+#flpin{
+    height: 400px;
+    width: 80%;
+    object-fit: cover;
+}
+h1{
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+ 
+#cards{
+    display: flex;
+}
+.cadre{
+    border: 1px solid rgb(254, 163, 226);
+    border-radius: 4px;
+    padding-bottom: 30px ;
+    text-align: center;
+    background-color: rgb(254, 163, 226);
+    
+}
+.listat{
+    padding: 20px;
+    margin: auto;
+    list-style: none;
+    width: 300px;
+    color: rgb(185, 14, 125);
+    
+}
+.texte{
+    text-align: center;
+}
+#lwsstani{
+    border: 1px solid rgb(185, 14, 125);
+}
+button{
+    background-color:  rgb(185, 14, 125);
+    border-radius: 4px;
+    color: white;
+    padding: 10px;
+}
