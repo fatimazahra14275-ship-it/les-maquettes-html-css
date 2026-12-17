@@ -1,0 +1,91 @@
+#top-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 100px;
+}
+body{
+    background-color: beige;
+}
+#header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1px solid darkgray;
+    background-color: darkgray;
+}
+#sonter{
+    display: flex;
+    
+    flex-direction: row;
+    gap: 30px;
+    
+}
+#sonter1{
+    width: 75%;
+}
+
+
+#sonter li::before{
+    content: "- ";
+}
+#sonter2 ol{
+    border: 2px solid gray;
+    list-style-type: none;
+    list-style-position: inside;
+    padding: 15px;
+    line-height: 2;
+    background-color: rgb(188, 186, 186);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#logo{
+    width: 70px;
+    height: 70px;
+}
+#cards li{
+    list-style: none;
+    
+   
+    
+}
+#cards ul{
+    
+    display: flex;
+    flex-direction: row;
+    padding: 0%;
+    gap: 50px;
+}
+#cards{
+    
+    padding: 10px ;
+
+}
+.image{
+    height: auto;
+    max-width: 100%;
+}
+#cards h4{
+    margin-top: 0%;
+    
+    font-style: italic;
+}
+.readmore{
+    text-align: right;
+
+}
+#pied{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1px solid gray;
+    background-color: gray;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+#avant-pied{
+    border: 3px solid rgb(196, 194, 194);
+}
