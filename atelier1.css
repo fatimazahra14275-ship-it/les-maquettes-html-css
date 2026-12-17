@@ -1,0 +1,60 @@
+#carte{
+    width: 50vw;
+    height: 50vh;
+    border: 1px solid gray;
+    margin-inline: auto;
+    box-shadow: 5px 5px 5px 5px grey;
+    border-radius: 25px;
+    padding: 3%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(1, 1, 86);
+    color: aliceblue;
+    padding: 2%;
+}
+#menu{
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    margin-right: 2%;
+}
+h1{
+    text-align: center;
+}
+#corps{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-left: 0%;
+    
+}
+.card{
+    width: 30%;
+    text-align: center;
+    padding-left: 0%;
+    
+}
+#html{
+    border: 2px solid rgb(207, 253, 207);
+    border-radius: 20px;
+    background-color: rgb(207,253,207);
+    
+}
+#css{
+    border: 2px solid rgb(206, 234, 255);
+    border-radius: 20px;
+    background-color: rgb(206,234,255);
+    
+}
+#flex{
+    border: 2px solid rgb(253, 238, 210);
+    border-radius: 20px;
+    background-color: rgb(253,238,210);
+    
+}
