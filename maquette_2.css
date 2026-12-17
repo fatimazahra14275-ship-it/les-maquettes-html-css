@@ -1,0 +1,61 @@
+.header{
+    border: 2px solid rgb(210, 208, 208) ;
+
+    background-color: rgb(210, 208, 208);
+    padding-bottom: 50px ;
+    
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    
+}
+
+.header button{
+    
+    text-align: center;
+    padding:10px 20px;
+    
+}
+#botona{
+    background-color: blue;
+    color: white;
+    width: 100%;
+}
+.tobehonest{
+    display: flex;
+    gap: 30px;
+}
+.cards{
+    list-style: none;
+    border:1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+} 
+
+.images{
+    width: 200px;
+    height: 200px;
+    padding-left: 100px;
+    object-fit: cover;
+    margin-top: 15px;
+}
+.cards li{
+    text-align: center;
+}
+#akhira{
+    padding-left: 60px;
+}
+ul{
+    
+    padding-left: 2%;
+    padding-right: 2%;
+    
+    
+}
+#fin{
+    text-align: center;
+    border: 1px solid aquamarine;
+    background-color: aquamarine;
+}
