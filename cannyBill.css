@@ -1,0 +1,76 @@
+body{
+    background-image: url(./backgroundimg.png);
+}
+#header{
+    display: flex;
+    color: aliceblue;
+    gap: 20px;
+    
+    
+}
+#mots{
+    display: flex;
+    list-style: none;
+
+    padding: 2%;
+    gap: 20px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 16px;
+}
+#topHeader{
+    display: flex;
+    justify-content: space-between;
+}
+#milieu{
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 6px black;
+}
+#titre{
+    font-size: 60px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+#sous-titre{
+    font-size: 40px;
+    font-style: italic ;
+}
+
+#cards{
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.colonne{
+    
+    background-color: aliceblue;
+    color: black;
+    border: 1px solid gray;
+    text-align: center;
+    width: 200px;
+    height: 400px;
+    padding: 10px;
+    
+}
+
+button{
+    margin-top: 30%;
+    padding: 10%;
+    border-radius: 10px;
+    border: none;
+}
+
+#lwl{ 
+    background: linear-gradient(to top , orange, rgb(234, 116, 6));
+}
+#tani{
+    background:linear-gradient(to top, orangered, rgb(250,100,5)) ;
+}
+#talt{ 
+    background:linear-gradient(to top, brown, rgb(250,50,40)) ;
+}
+#rabae{
+    background: linear-gradient(to top, rgb(160, 4, 191), rgb(170,10,180)) ;
+}
