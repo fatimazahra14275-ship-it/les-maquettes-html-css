@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(253, 241, 226);
+}
+#page{
+    width: 50vw;
+    height: 50vh;
+    border: 1px solid gray;
+    margin-inline: auto;
+    margin-top: 10%;
+    box-shadow: 5px 5px 5px 4px gray;
+    border-radius: 20px ;
+    padding: 2%;
+    background-color: rgb(255, 230, 198);
+    
+}
+#cote{
+    width: 40%;
+    height: 60%;
+    border: 3px solid rgb(194, 156, 106);
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    border-radius: 3%;
+    background-color: burlywood;
+    
+}
+#cote img{
+    width: 100%;
+    height: auto;
+    float: right;
+}
+#milieu{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+}
+#text{
+    width: 60%;
+    height: auto;
+    font-size: 20px;
+}
